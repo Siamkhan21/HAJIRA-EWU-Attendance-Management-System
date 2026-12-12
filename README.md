@@ -12,5 +12,5 @@ A normalized (3NF) relational database and Oracle APEX web application built for
 - **Executive Analytics Dashboard:** Live KPI cards and Oracle JET charts tracking attendance distribution and departmental attendance rates.
 
 ## Repository Contents
-- `project.ddl.sql` — Complete Oracle DDL, constraints, indexes, triggers, and sample dataset.
+- `project ddl.sql` — Complete Oracle DDL, constraints, indexes, triggers, and sample dataset.
 - `HAJIRA.sql` — Exported Oracle APEX application (Workspace: `GROUP_9_PROJECT`).
